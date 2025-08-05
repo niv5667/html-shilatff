@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+}
+h1 {
+  text-transform: uppercase;
+  font-size: 3rem;
+}
+.text {
+     width: 50%;
+     margin-top: 100px;
+     margin-left: 25%;
+     text-align: center;
+     color: white;
+
+
+}
+.f-img {
+     border: 5px solid white;
+}
